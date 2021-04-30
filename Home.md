@@ -9,7 +9,7 @@ The app is written with Swift 5 using the latest version of Xcode. Dependency ma
 Nothing out of the ordinary for most iOS projects.
 
 * Make sure you have the latest version of MacOS and Xcode.
-* Set up your developer pr profile within Xcode. - 
+* Set up your developer profile within Xcode.
 * Install Cocoapods.
 * Clone project and run `pod install` in the main project folder to install dependencies.
 
