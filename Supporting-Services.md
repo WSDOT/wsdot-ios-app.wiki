@@ -1,0 +1,1 @@
+Most information for the app is collected server side from various [WSDOT APIs](https://www.wsdot.com/traffic/api/) and presented to the app. This page details all support applications and services used by the app.
