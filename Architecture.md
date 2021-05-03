@@ -1,3 +1,3 @@
-The WSDOT iOS app using a Model–View–Presenter (MVP) architecture.
+The WSDOT iOS app using a Model–View–Presenter (MVP) architecture. The majority of screens in the app are created using a ViewController (Presenter), Storyboard (View) and Store (Model). 
 
-The majority of screens in the app are created using a ViewController (Presenter), Storyboard (View) and Store (Model). The Store files ([example](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/FerryRealmStore.swift)) handle downloading data from the server and saving it to the local [Realm](https://realm.i) database. 
+The Store files ([example](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/FerryRealmStore.swift)) handle downloading data from the server and saving it to the local [Realm](https://realm.i) database. [Alamofire](https://github.com/Alamofire/Alamofire) and [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) are used for downloading the various data files. The main types of data all have their own cache time, or time until the app will automatically fetch new data, defined in [CachesStore.swift](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/CachesStore.swift).
