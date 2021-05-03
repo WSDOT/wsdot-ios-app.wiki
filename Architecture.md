@@ -1,3 +1,7 @@
-The WSDOT iOS app using a Model–View–Presenter (MVP) architecture. The majority of screens in the app are created using a ViewController (Presenter), Storyboard (View) and Store (Model). 
+The WSDOT iOS app using a Model–View–Presenter (MVP) architecture. The majority of screens in the app are created using a Store (Model),  Storyboard (View) and ViewController (Presenter). 
 
 The Store files ([example](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/FerryRealmStore.swift)) handle downloading data from the server and saving it to the local [Realm](https://realm.i) database. [Alamofire](https://github.com/Alamofire/Alamofire) and [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) are used for downloading the various data files. The main types of data all have their own cache time, or time until the app will automatically fetch new data, defined in [CachesStore.swift](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/CachesStore.swift).
+
+The Storyboards define the flow of screens in the app. Most are broken up into separate files based on the sections of the app. More information about Storyboards can be found in the [Apple Documentation](https://developer.apple.com/library/archive/documentation/ToolsLanguages/Conceptual/Xcode_Overview/DesigningwithStoryboards.html).
+
+The View Controllers ([example](https://github.com/WSDOT/wsdot-ios-app/blob/master/wsdot/CameraViewController.swift)) handle putting it all together and presenting a screen. Most View Controllers have references to views found in the Storyboards. These references are labeled with `@IBOutlet`.
