@@ -2,7 +2,7 @@
 
 The WSDOT mobile app contains traffic and travel info for the state of Washington. It includes statewide traffic cameras, travel alerts, mountain pass reports, ferry schedules and bulletins, Vessel Watch, and northbound Canadian border wait times. It is published on the [App Store](https://apps.apple.com/us/app/wsdot/id387209224) through [App Store Connect](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjf84TY0KbwAhXfHzQIHVQRBfgQFjAAegQIAxAE&url=https%3A%2F%2Fappstoreconnect.apple.com%2F&usg=AOvVaw2KfQQ_UQxTqT8kU8j8NBSn). 
 
-The app is written with Swift 5 using the latest version of Xcode. Dependency management with [Cocoapods](https://guides.cocoapods.org/using/getting-started.html) (v1.16.2). 
+The app is written with Swift 5 using the latest version of Xcode. Dependency management with [CocoaPods](https://guides.cocoapods.org/using/getting-started.html) (v1.16.2). 
 
 
 ## Getting Started
@@ -11,7 +11,7 @@ Nothing out of the ordinary for most iOS projects.
 
 * Make sure you have the latest version of MacOS and Xcode.
 * Set up your developer profile within Xcode.
-* Install Cocoapods.
+* Install CocoaPods.
 * Clone project and run `pod install` in the main project folder to install dependencies.
 * Open the WSDOT.xcworkspace project in Xcode to get the CocoaPods workspace.
 
