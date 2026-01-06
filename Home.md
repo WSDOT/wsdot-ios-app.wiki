@@ -7,8 +7,6 @@ The app is written with Swift 5 using the latest version of Xcode. Dependency ma
 
 ## Getting Started
 
-Nothing out of the ordinary for most iOS projects.
-
 * Make sure you have the latest version of MacOS and Xcode.
 * Set up your developer profile within Xcode.
 * Install CocoaPods.
